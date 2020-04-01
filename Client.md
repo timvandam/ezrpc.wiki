@@ -1,8 +1,18 @@
 # Table of Contents
 
+- [Constructor(host, port, [options])](#constructorhost-port-options)
 - [Properties](#properties)
 - [Methods](#methods)
   - [call(methodName, ...args)](#callmethodname-args)
+
+# Constructor(host, port, [options])
+- `host` - The address of the server to connect to
+- `port` - The port of the server to connect to
+- `options` - Optional
+  - `maxReconnectAttempts` - Default = 5. The amount of times to attempt to reconnect before destroying this instance
+  - `reconnectDelay` - Default = 1000 ms. The delay between reconnect attempts. Is used by `reconnectStrategy`
+  - `reconnectStrategy` - Default = [Client.ReconnectStrategies.Exponential(2)](https://github.com/timvandam/ezrpc/wiki/ReconnectStrategies#exponentialbase). A function that computes the delay between subsequent reconnect attempts. Receives the arguments `previousAttempts` and `reconnectDelay`
+
 
 # Properties
 Listed below are Client properties meant to be used
