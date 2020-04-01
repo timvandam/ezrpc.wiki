@@ -32,5 +32,5 @@ Not all methods are listed here, only methods that are intended to be used
 ### call(methodName, ...args)
 - `methodName` - The name of the function to call
 - `...args` - The arguments to provide to the function. Arguments should will compatible with JSON as they are transported to the server as JSON with `JSON.stringify`
-#### 1.1.0 or later is required to use this method
+#### 1.1.1 or later is required to use this method
 Returns a `Promise` that will resolve/reject with whatever the remote function call returns/throws. While you can freely use this method, it is recommended to use the `methods` property instead. `client.methods.myMethod` will return `client.call.bind(this, 'myMethod')`, so there is virtually no difference to using `call`.
