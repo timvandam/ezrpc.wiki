@@ -24,7 +24,7 @@ Not all methods are listed here, only methods that are intended to be used
 
 ### addMethods(methodObject)
 - `methodObject` - An object mapping method names to functions
-#### 1.1.0 or later is required to use this method
+#### 1.1.1 or later is required to use this method
 Adds or overwrites a method exposed to the client
 
 ### addMethods(...methods)
