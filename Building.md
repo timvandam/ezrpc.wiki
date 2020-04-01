@@ -17,4 +17,5 @@ The CLI is located in `/node_modules/.bin/ezrpc` when installing locally, and is
 ```
 
 ## Prerequisites
-For the CLI to be able to build your microservices, you will need to tell it which files are entrypoints for your microservices/processes. You do this by placing a comment like this on the very first line of such files: `/* ezrpc-microserviceName */`.
+- The CLI uses fs.promises. Please make sure your node version supports it. It has been confirmed to work with **Node v13.12.0**
+- For the CLI to be able to build your microservices, you will need to tell it which files are entrypoints for your microservices/processes. You do this by placing a comment like this on the very first line of such files: `/* ezrpc-microserviceName */`.
