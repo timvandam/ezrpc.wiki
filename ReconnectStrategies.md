@@ -1,5 +1,5 @@
 # ReconnectStrategies
-ReconnectStrategies can be used to adjust the reconnect behavior of clients. ReconnectStrategies are functions that receive `previousAttempts` and `reconnectDelay` as arguments and return an adjusted `reconnectDelay` that will be used as delay before attempting the next reconnect.
+`ReconnectStrategies` can be used to adjust the reconnect behavior of `Client` instances. `ReconnectStrategies` are `functions` that receive `previousAttempts` and `reconnectDelay` as arguments and return an adjusted `reconnectDelay` that will be used as delay before attempting the next reconnect.
 
 # Table of Contents
 
@@ -9,11 +9,11 @@ ReconnectStrategies can be used to adjust the reconnect behavior of clients. Rec
   - [Linear([slope])](#linearslope)
 
 # Properties
-Listed below are static properties of the ReconnectStrategies class
-- `Static` - A ReconnectStrategy that always returns `reconnectDelay`
+Listed below are static properties of the `ReconnectStrategies` class
+- `Static` - A `ReconnectStrategy` that always returns `reconnectDelay`
 
 # Methods
-All methods below are static. They can be used to generate ReconnectStrategies
+All methods below are static. They can be used to generate `ReconnectStrategies`
 
 ### Exponential([base])
 - `base`. Optional. Default = 2
