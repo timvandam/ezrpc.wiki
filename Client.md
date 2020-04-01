@@ -18,11 +18,11 @@
 
 
 # Properties
-Listed below are Client properties meant to be used
-- `socket` - A net.Socket instance. Can be used to add listeners
-- `methods` - A Proxy that will return a call to the server whenever a property is accessed
-- `reconnecting` - A boolean indicating whether the client is currently attempting to reconnect with the server
-- `destroyed` - A boolean indicating whether reconnecting has failed
+Listed below are `Client` properties meant to be used
+- `socket` - A `net.Socket` instance. Can be used to add listeners
+- `methods` - A `Proxy` that will return a call to the server whenever a property is accessed
+- `reconnecting` - A `boolean` indicating whether the client is currently attempting to reconnect with the server
+- `destroyed` - A `boolean` indicating whether reconnecting has failed
 - `ReconnectStrategies` - View [ReconnectStrategies](https://github.com/timvandam/ezrpc/wiki/ReconnectStrategies)
 - - 1.3.0 or later is required to use this property
 
