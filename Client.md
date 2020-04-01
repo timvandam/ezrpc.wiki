@@ -1,0 +1,22 @@
+# Table of Contents
+
+- [Properties](#properties)
+- [Methods](#methods)
+  - [call(methodName, ...args)](#callmethodname-args)
+
+# Properties
+Listed below are Client properties meant to be used
+- `socket` - A net.Socket instance. Can be used to add listeners
+- `methods` - A Proxy that will return a call to the server whenever a property is accessed
+- `reconnecting` - A boolean indicating whether the client is currently attempting to reconnect with the server
+- `destroyed` - A boolean indicating whether reconnecting has failed
+- `ReconnectStrategies` - View [ReconnectStrategies](https://github.com/timvandam/ezrpc/wiki/ReconnectStrategies)
+
+# Methods
+Not all methods are listed here, only methods that are intended to be used
+
+### call(methodName, ...args)
+- `methodName` - The name of the function to call
+- `...args` - The arguments to provide to the function. Arguments should will compatible with JSON as they are transported to the server as JSON with `JSON.stringify`
+#### 1.1.0 or later is required to use this method
+Returns a `Promise` that will resolve/reject with whatever the remote function call returns/throws. While you can freely use this method, it is recommended to use the `methods` property instead. `client.methods.myMethod` will return `client.call.bind(this, 'myMethod')`, so there is virtually no difference to using `call`.
