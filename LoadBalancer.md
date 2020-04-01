@@ -17,7 +17,7 @@ The `LoadBalancer` is a [`Server`](https://github.com/timvandam/ezrpc/wiki/Serve
 - - `maxReconnectAttempts` - Default = -1 to infinitely attempt reconnecting
 - - `reconnectStrategy` - Default = [Client.ReconnectStrategies.Linear(2)](https://github.com/timvandam/ezrpc/wiki/ReconnectStrategies#linearslope)
 
-1.3.1 is required for options
+1.3.1 or later is required to use options
 
 # Properties
 Listed below are `LoadBalancer` properties meant to be used. `LoadBalancer` extends [`Server`](https://github.com/timvandam/ezrpc/wiki/Server), so all properties of `Server` are also properties of `LoadBalancer`
