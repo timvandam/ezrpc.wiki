@@ -7,7 +7,7 @@ To solve this caveat to the beforementioned approach `ezrpc` offers a CLI build 
 
 For the CLI to be able to build your microservices, you will need to tell it which files are entrypoints for your microservices/processes. You do this by placing a comment like this on the very first line of such files: `/* ezrpc-microserviceName */`.
 
-The CLI will detect these files, and build their microservices into a folder with the name `microserviceName`
+The CLI will detect these files and build their microservices into a folder with the name `microserviceName`
 
 When installing `ezrpc` locally the CLI will be located in `node_modules/.bin/ezrpc`, when installing globally you can call `ezrpc` right off the bat.
 
