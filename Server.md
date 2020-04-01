@@ -13,7 +13,7 @@
 # Properties
 Each `Server` instance has various properties. Listed below are all properties intended to be used.
 - `methods` - A `Proxy` that contains all methods available to connected clients
-- `module` - A `Proxy` that contains the property `exports`, which can be used to set add many methods to the `methods` property
+- `module` - A `Proxy` that contains the property `exports`, which can be used to add many methods to the `methods` property
   - 1.2.0 or later is required to access this property
   - `module.exports` is the same as `methods`
   - `module.exports = { ... }` clears `methods` and then adds all methods in the provided object
