@@ -1,10 +1,14 @@
 # Table of Contents
 
+- [Constructor(port)](#constructorport)
 - [Properties](#properties)
 - [Methods](#methods)
   - [addMethods(methodObject)](#addmethodsmethodobject)
   - [addMethods(...methods)](#addmethodsmethods)
   - [removeMethods(...methods)](#removemethodsmethods)
+
+# Constructor(port)
+- `port` - The port to listen at
 
 # Properties
 Each Server instance has various properties. Listed below are all properties intended to be used.
