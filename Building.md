@@ -1,5 +1,8 @@
 # Building (experimental since 1.4.0)
-When building an application with microservices it is recommended to build your microservices in the same location as the rest of your project. While `ezrpc` makes this easy to do, it can cause difficulty when deploying. To resolve this you can use the CLI tool that was added in 1.4.0.
+When building an application with microservices there are two ways of doing it:
+1. Building each microservice in a seperate environment
+2. Building all your microservices in the same environment
+Both are possible when using `ezrpc`. The second option can make it difficult to deploy each microservice, but `ezrpc` makes this easy to do with the CLI tool that was added in 1.4.0.
 
 The CLI is located in `/node_modules/.bin/ezrpc` when installing locally, and is available anywhere in your terminal when installing globally.
 
