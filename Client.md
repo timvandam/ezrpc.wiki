@@ -10,9 +10,9 @@
 - `port` - The port of the server to connect to
 - `options` - Optional
   - `maxReconnectAttempts` - Default = 5. The amount of times to attempt to reconnect before destroying this instance. Can be set to `-1` to infinitely try reconnecting
-  -  - 1.3.0 or later is required to use this option
+  -  - 1.1.1 or later is required to use this option
   - `reconnectDelay` - Default = 1000 ms. The delay between reconnect attempts. Is used by `reconnectStrategy`
-  -  - 1.3.0 or later is required to use this option
+  -  - 1.1.1 or later is required to use this option
   - `reconnectStrategy` - Default = [Client.ReconnectStrategies.Exponential(2)](https://github.com/timvandam/ezrpc/wiki/ReconnectStrategies#exponentialbase). A function that computes the delay between subsequent reconnect attempts. Receives the arguments `previousAttempts` and `reconnectDelay`
   -  - 1.3.0 or later is required to use this option
 
