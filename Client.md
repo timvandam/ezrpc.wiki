@@ -24,6 +24,7 @@ Listed below are Client properties meant to be used
 - `reconnecting` - A boolean indicating whether the client is currently attempting to reconnect with the server
 - `destroyed` - A boolean indicating whether reconnecting has failed
 - `ReconnectStrategies` - View [ReconnectStrategies](https://github.com/timvandam/ezrpc/wiki/ReconnectStrategies)
+- - 1.3.0 or later is required to use this property
 
 # Methods
 Not all methods are listed here, only methods that are intended to be used
