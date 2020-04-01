@@ -13,7 +13,7 @@ The `LoadBalancer` is a [`Server`](https://github.com/timvandam/ezrpc/wiki/Serve
 # Constructor(servers, port, [options])
 - `servers` - An array of objects with the properties `host` and `port`, defining which servers to load-balance for
 - `port` - The port to listen at
-- `options` - Optional. These options are applied to the [`Client`](https://github.com/timvandam/ezrpc/wiki/Client) instances `LoadBalancer` creates to connect to its child servers.
+- `options` - Optional. These options are applied to the [`Client`](https://github.com/timvandam/ezrpc/wiki/Client) instances `LoadBalancer` creates to connect to its child servers
 - - `maxReconnectAttempts` - Default = -1 to infinitely attempt reconnecting
 - - `reconnectStrategy` - Default = [Client.ReconnectStrategies.Linear(2)](https://github.com/timvandam/ezrpc/wiki/ReconnectStrategies#linearslope)
 
