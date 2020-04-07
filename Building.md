@@ -3,7 +3,7 @@ When building an application with microservices there are two ways of doing it:
 1. Building each microservice in a seperate environment
 2. Building all your microservices in the same environment
 
-Both are possible when using `ezrpc`. The second option can make it difficult to deploy each microservice, but `ezrpc` makes this easy to do with the CLI tool that was added in 1.4.0.
+Both are possible when using `ezrpc`. The second option can make it difficult to deploy each microservice, but `ezrpc` makes this easy to do with the CLI tool that was added in 1.4.0. This CLI tool will create a folder for each micro service with only the files they need & will generate an appropriate package.json.
 
 The CLI is located in `/node_modules/.bin/ezrpc` when installing locally, and is available anywhere in your terminal when installing globally.
 
